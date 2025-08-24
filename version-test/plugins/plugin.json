@@ -1,0 +1,25 @@
+{
+    "$schema": "https://go.kicad.org/api/schemas/v1",
+    "identifier": "com.github.g200kg.kicad-pcm-package-test",
+    "name": "VersionTest",
+    "description": "KiCad IPC API Version Test",
+    "runtime": {
+        "type": "python",
+        "min_version": "3.10"
+    },
+    "actions": [
+        {
+            "identifier": "version-test",
+            "name": "VersionTest",
+            "description": "KiCad IPC API Version Test",
+            "show-button": true,
+            "scopes": [
+                "pcb"
+            ],
+            "entrypoint": "VersionTest.py",
+            "icons-light": [
+                "icons/icon_24.png"
+            ]
+        }
+    ]
+}

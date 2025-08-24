@@ -1,0 +1,40 @@
+{
+    "$schema": "https://go.kicad.org/pcm/schemas/v1",
+    "name": "IPC-Version-Test",
+    "description": "KiCad IPC API VersionTest",
+    "description_full": "KiCad IPC API Version test plugin for PCM package test",
+    "identifier":"com.github.g200kg.kicad-pcm-package-test",
+    "type":"plugin",
+    "author": {
+        "contact":{
+            "github":"https://github.com/g200kg",
+            "twitter":"@g200kg",
+            "web":"https://www.g200kg.com"
+        },
+        "name":"g200kg"
+    },
+    "maintainer":{
+        "contact":{
+            "github":"https://github.com/g200kg",
+            "twitter":"@g200kg",
+            "web":"https://www.g200kg.com"
+        },
+        "name":"g200kg"
+    },
+    "resources": {
+        "homepage": "https://github.com/g200kg/version-test"
+    },
+    "license":"MIT",
+    "versions":[
+        {
+            "kicad_version": "9.0",
+            "platforms": [
+                "linux",
+                "macos",
+                "windows"
+            ],
+            "status": "development",
+            "version": "0.1.0"
+        }
+    ]
+}
